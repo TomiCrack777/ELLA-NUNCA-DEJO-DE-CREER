@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flexbox - Ejercicio Práctico</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    #contenedor {
+      display: flex;
+      justify-content: space-around; 
+      align-items: center;          
+      min-height: 100vh;            
+      background-color: #f0f0f0;
+      flex-wrap: wrap;              
+      gap: 10px;                    
+    }
+
+    .caja {
+      background-color: #3498db;
+      color: white;
+      font-size: 2rem;
+      font-family: Arial, sans-serif;
+      width: 80px;
+      height: 80px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+
+    @media (max-width: 600px) {
+      #contenedor {
+        flex-direction: column;
+        justify-content: center; 
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="contenedor">
+    <div class="caja">1</div>
+    <div class="caja">2</div>
+    <div class="caja">3</div>
+    <div class="caja">4</div>
+    <div class="caja">5</div>
+  </div>
+</body>
+</html>
